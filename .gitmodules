@@ -1,0 +1,4 @@
+[submodule "code"]
+	path = code
+	url = git@github.com:djarecka/simple2_scripts.git
+	datalad-url = git@github.com:djarecka/simple2_scripts.git
