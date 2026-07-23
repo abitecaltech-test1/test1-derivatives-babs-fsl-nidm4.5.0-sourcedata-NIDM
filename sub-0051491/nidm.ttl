@@ -1,0 +1,1113 @@
+@prefix bids: <http://bids.neuroimaging.io/> .
+@prefix crypto: <http://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dctypes: <http://purl.org/dc/dcmitype/> .
+@prefix dicom: <http://neurolex.org/wiki/Category/DICOM_term/> .
+@prefix ilx: <http://uri.interlex.org/> .
+@prefix ndar: <https://ndar.nih.gov/api/datadictionary/v2/dataelement/> .
+@prefix nfo: <http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#> .
+@prefix nidm: <http://purl.org/nidash/nidm#> .
+@prefix niiri: <http://iri.nidash.org/> .
+@prefix onli: <http://neurolog.unice.fr/ontoneurolog/v3.0/instrument.owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix reproschema: <http://schema.repronim.org/> .
+@prefix schema: <https://schema.org/> .
+@prefix sio: <http://semanticscience.org/ontology/sio.owl#> .
+@prefix term_0010_1022: <http://uri.interlex.org/dicom/uris/terms/0010_1022> .
+@prefix term_BehavioralInstrument: <http://purl.org/nidash/nidm#BehavioralInstrument> .
+@prefix term_CAO_00910: <http://www.cognitiveatlas.org/ontology/cogat.owl#CAO_00910> .
+@prefix term_CAO_00962: <http://www.cognitiveatlas.org/ontology/cogat.owl#CAO_00962> .
+@prefix term_Diagnosis: <http://ncitt.ncit.nih.gov/Diagnosis> .
+@prefix term_M0000344: <http://id.nlm.nih.gov/mesh/2018/M0000344> .
+@prefix term_PATO_0002201: <http://purl.obolibrary.org/obo/PATO_0002201> .
+@prefix term_ilx_0100400: <http://uri.interlex.org/ilx_0100400> .
+@prefix term_ilx_0101292: <http://uri.interlex.org/base/ilx_0101292> .
+@prefix term_ilx_0739359: <http://uri.interlex.org/base/ilx_0739359> .
+@prefix term_ilx_0739363: <http://uri.interlex.org/base/ilx_0739363> .
+@prefix term_ilx_0739365: <http://uri.interlex.org/base/ilx_0739365> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+niiri:ADI_RRB_TOTAL_C_2s8kji a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADI_RRB_TOTAL_C" ;
+    dct:description "Restricted, Repetitive, and Stereotyped Patterns of Behavior Subscore (C) Total for Autism Diagnostic Interview-Revised" ;
+    nidm:maxValue "12" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "ADI_RRB_TOTAL_C" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADI_R_ONSET_TOTAL_D_152ah6e a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADI_R_ONSET_TOTAL_D" ;
+    dct:description "Abnormality of Development Evident at or Before 36 Months Subscore (D) Total for Autism Diagnostic Interview-Revised" ;
+    nidm:maxValue "5" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "ADI_R_ONSET_TOTAL_D" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADI_R_RSRCH_RELIABLE_44nvpm a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADI_R_RSRCH_RELIABLE" ;
+    dct:description "Was ADI scored and administered by research reliable personnel?" ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "ADI_R_RSRCH_RELIABLE" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices [ rdfs:label "research reliable" ;
+            reproschema:value "1" ],
+        [ rdfs:label "not research reliable" ;
+            reproschema:value "0" ] ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADI_R_SOCIAL_TOTAL_A_oa4kt1 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADI_R_SOCIAL_TOTAL_A" ;
+    dct:description "Reciprocal Social Interaction Subscore (A)Total for Autism Diagnostic Interview-Revised" ;
+    nidm:maxValue "30" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "ADI_R_SOCIAL_TOTAL_A" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADI_R_VERBAL_TOTAL_BV_20medvm a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADI_R_VERBAL_TOTAL_BV" ;
+    dct:description "Abnormalities in Communication Subscore (B) Total for Autism Diagnostic Interview-Revised" ;
+    nidm:maxValue "26" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "ADI_R_VERBAL_TOTAL_BV" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADOS_COMM_1btckt5 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADOS_COMM" ;
+    dct:description "Communication total subscore of the classic ADOS" ;
+    nidm:isAbout term_CAO_00962: ;
+    nidm:maxValue "8" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "ADOS_COMM" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADOS_GOTHAM_RRB_3ivmn33 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADOS_GOTHAM_RRB" ;
+    dct:description "Restricted and Repetitive Behaviors Total Subscore for Gotham Algorithm of the ADOS" ;
+    nidm:isAbout term_CAO_00962: ;
+    nidm:maxValue "8" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "ADOS_GOTHAM_RRB" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADOS_GOTHAM_SEVERITY_3d9oct2 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADOS_GOTHAM_SEVERITY" ;
+    dct:description "Individually calibrated severity score for Gotham Algorithm of the ADOS" ;
+    nidm:isAbout term_CAO_00962: ;
+    nidm:maxValue "10" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "ADOS_GOTHAM_SEVERITY" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADOS_GOTHAM_SOCAFFECT_1c731j2 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADOS_GOTHAM_SOCAFFECT" ;
+    dct:description "Social affect total subscore for Gotham Algorithm of the ADOS" ;
+    nidm:maxValue "8" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "ADOS_GOTHAM_SOCAFFECT" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADOS_GOTHAM_TOTAL_578t8a a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADOS_GOTHAM_TOTAL" ;
+    dct:description "Social Affect Total + Restricxted and Repetitive Behaviors Total" ;
+    nidm:isAbout term_CAO_00962: ;
+    nidm:maxValue "28" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "ADOS_GOTHAM_TOTAL" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADOS_MODULE_lgv0jh a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADOS_MODULE" ;
+    dct:description "Autism Diagnostic Observation Schedule Module" ;
+    nidm:maxValue "4" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "ADOS_MODULE" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADOS_RSRCH_RELIABLE_1bidqik a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADOS_RSRCH_RELIABLE" ;
+    dct:description "Was ADOS scored and administered by research reliable personnel?" ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "ADOS_RSRCH_RELIABLE" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices [ rdfs:label "research reliable" ;
+            reproschema:value "1" ],
+        [ rdfs:label "not research reliable" ;
+            reproschema:value "0" ] ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADOS_SOCIAL_3c256lc a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADOS_SOCIAL" ;
+    dct:description "Social total subscore of the classic ADOS" ;
+    nidm:isAbout term_CAO_00962: ;
+    nidm:maxValue "14" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "ADOS_SOCIAL" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADOS_STEREO_BEHAV_dc5jge a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADOS_STEREO_BEHAV" ;
+    dct:description "Stereotyped behaviors and restricted interests total subscore of the classic ADOSS" ;
+    nidm:isAbout term_CAO_00962: ;
+    nidm:maxValue "8" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "ADOS_STEREO_BEHAV" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:ADOS_TOTAL_7n4g9h a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "ADOS_TOTAL" ;
+    dct:description "Classic Total ADOS Score (Communication subscore + Social interaction subscore)" ;
+    nidm:isAbout term_CAO_00962: ;
+    nidm:maxValue "22" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "ADOS_TOTAL" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:AGE_AT_MPRAGE_13q93m6 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "AGE_AT_MPRAGE" ;
+    dct:description "Age at anatomical scan in years" ;
+    nidm:maxValue "64" ;
+    nidm:minValue "6.47" ;
+    nidm:sourceVariable "AGE_AT_MPRAGE" ;
+    nidm:valueType xsd:float ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:AGE_AT_SCAN_3nnia3l a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "age at scan" ;
+    dct:description "Age at time of scan in years" ;
+    nidm:isAbout term_ilx_0100400: ;
+    nidm:maxValue "47" ;
+    nidm:minValue "6" ;
+    nidm:sourceVariable "AGE_AT_SCAN" ;
+    nidm:valueType xsd:float ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:AQ_TOTAL_3alsd04 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "AQ_TOTAL" ;
+    dct:description "Total raw score of the autism quotient" ;
+    nidm:maxValue "50" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "AQ_TOTAL" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:BMI_1vn4o0m a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "BMI" ;
+    dct:description "Body mass index" ;
+    nidm:isAbout term_0010_1022: ;
+    nidm:maxValue "40" ;
+    nidm:minValue "15" ;
+    nidm:sourceVariable "BMI" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:COMORBIDITY_fmukvk a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "COMORBIDITY" ;
+    dct:description "Any other comorbidities?" ;
+    nidm:maxValue "" ;
+    nidm:minValue "" ;
+    nidm:sourceVariable "COMORBIDITY" ;
+    nidm:valueType xsd:string ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:CURRENT_MED_STATUS_1vc6meg a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "CURRENT_MED_STATUS" ;
+    dct:description "Currently taking medications?" ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "CURRENT_MED_STATUS" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices [ rdfs:label "taking medication" ;
+            reproschema:value "1" ],
+        [ rdfs:label "not taking any medications" ;
+            reproschema:value "0" ] ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:DSM_IV_TR_1f5tjqv a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "DSM_IV_TR" ;
+    dct:description "DSM-IV-TR PDD Category" ;
+    nidm:isAbout term_Diagnosis: ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "DSM_IV_TR" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices [ rdfs:label "Control" ;
+            reproschema:value "0" ],
+        [ rdfs:label "Autism" ;
+            reproschema:value "1" ],
+        [ rdfs:label "PDD-NOS" ;
+            reproschema:value "3" ],
+        [ rdfs:label "Aspergers or PDD-NOS" ;
+            reproschema:value "4" ],
+        [ rdfs:label "Aspergers" ;
+            reproschema:value "2" ] ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:DX_GROUP_3rnktc5 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "diagnostic group" ;
+    dct:description "diagnosis" ;
+    nidm:isAbout term_Diagnosis: ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "DX_GROUP" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices [ rdfs:label "Autism" ;
+            reproschema:value "1" ],
+        [ rdfs:label "Control" ;
+            reproschema:value "2" ] ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:EYE_STATUS_AT_SCAN_31nh9cg a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "EYE_STATUS_AT_SCAN" ;
+    dct:description "Eye status during rest scan" ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "EYE_STATUS_AT_SCAN" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices [ rdfs:label "Open" ;
+            reproschema:value "1" ],
+        [ rdfs:label "Closed" ;
+            reproschema:value "2" ] ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:FIQ_2gtns2q a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "FIQ" ;
+    dct:description "Full IQ Standard Score" ;
+    nidm:isAbout term_ilx_0739365: ;
+    nidm:maxValue "170" ;
+    nidm:minValue "30" ;
+    nidm:sourceVariable "FIQ" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:FIQ_TEST_TYPE_21vpgsg a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "FIQ_TEST_TYPE" ;
+    dct:description "IQ test administered for full scale" ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "FIQ_TEST_TYPE" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices "DAS_II_SA",
+        "GIT",
+        "HAWIK",
+        "WAIS_III",
+        "WASI",
+        "WISC_III",
+        "WISC_III_DUTCH",
+        "WISC_IV_4_SUBTESTS",
+        "WISC_IV_FULL",
+        "WST" ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:HANDEDNESS_CATEGORY_crg13 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "handedness" ;
+    dct:description "subject handedness category" ;
+    nidm:isAbout term_PATO_0002201: ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "HANDEDNESS_CATEGORY" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices [ rdfs:label "Right" ;
+            reproschema:value "R" ],
+        [ rdfs:label "Ambidexterous" ;
+            reproschema:value "Ambi" ],
+        [ rdfs:label "Left" ;
+            reproschema:value "L" ] ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:HANDEDNESS_SCORES_1eo82j0 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "HANDEDNESS_SCORES" ;
+    dct:description "subject handedness scores" ;
+    nidm:isAbout term_PATO_0002201: ;
+    nidm:maxValue "100" ;
+    nidm:minValue "-100" ;
+    nidm:sourceVariable "HANDEDNESS_SCORES" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:MEDICATION_NAME_3dtsrca a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "MEDICATION_NAME" ;
+    dct:description "Active ingredient of any current psychoactive medications" ;
+    nidm:maxValue "" ;
+    nidm:minValue "" ;
+    nidm:sourceVariable "MEDICATION_NAME" ;
+    nidm:valueType xsd:string ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:OFF_STIMULANTS_AT_SCAN_1lqs782 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "OFF_STIMULANTS_AT_SCAN" ;
+    dct:description "Off stimulants 24 hours prior to scan?" ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "OFF_STIMULANTS_AT_SCAN" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices [ rdfs:label "Yes" ;
+            reproschema:value "1" ],
+        [ rdfs:label "No" ;
+            reproschema:value "0" ] ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:PIQ_3rhjp1l a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "PIQ" ;
+    dct:description "performance intelligence score" ;
+    nidm:isAbout term_ilx_0739363: ;
+    nidm:maxValue "166" ;
+    nidm:minValue "31" ;
+    nidm:sourceVariable "PIQ" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:PIQ_TEST_TYPE_5oan7a a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "PIQ_TEST_TYPE" ;
+    dct:description "IQ test administered for performance IQ" ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "PIQ_TEST_TYPE" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices "DAS_II_SA",
+        "GIT",
+        "HAWIK",
+        "RAVENS",
+        "WAIS_III",
+        "WASI",
+        "WISC_III",
+        "WISC_III_DUTCH",
+        "WISC_IV_4_SUBTESTS",
+        "WISC_IV_FULL",
+        "WST" ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:SCQ_TOTAL_3okmkot a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "SCQ_TOTAL" ;
+    dct:description "Social communication questionaire total" ;
+    nidm:maxValue "39" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "SCQ_TOTAL" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:SEX_33lb1ms a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "SEX" ;
+    dct:description "subject gender" ;
+    nidm:isAbout term_ilx_0101292: ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "SEX" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices [ rdfs:label "Male" ;
+            reproschema:value "1" ],
+        [ rdfs:label "Female" ;
+            reproschema:value "2" ] ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:SRS_AWARENESS_2bhs1h6 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "SRS_AWARENESS" ;
+    dct:description "Social responsiveness scale social awareness subscore raw total" ;
+    nidm:maxValue "" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "SRS_AWARENESS" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:SRS_COGNITION_3faiggt a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "SRS_COGNITION" ;
+    dct:description "Social responsiveness scale social cognition subscore raw total" ;
+    nidm:maxValue "" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "SRS_COGNITION" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:SRS_COMMUNICATION_1o6sb4r a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "SRS_COMMUNICATION" ;
+    dct:description "Social responsiveness scale - social communication subscore raw total" ;
+    nidm:maxValue "" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "SRS_COMMUNICATION" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:SRS_MANNERISMS_31l4bkj a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "SRS_MANNERISMS" ;
+    dct:description "Social responsiveness scale autistic mannerisms subscore raw total" ;
+    nidm:maxValue "" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "SRS_MANNERISMS" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:SRS_MOTIVATION_11lbk80 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "SRS_MOTIVATION" ;
+    dct:description "Social responsiveness scale - social motivation subscore raw total" ;
+    nidm:maxValue "" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "SRS_MOTIVATION" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:SRS_RAW_TOTAL_12ok81p a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "SRS_RAW_TOTAL" ;
+    dct:description "Total raw score for the Social Responsiveness Scale" ;
+    nidm:maxValue "" ;
+    nidm:minValue "0" ;
+    nidm:sourceVariable "SRS_RAW_TOTAL" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:SRS_VERSION_1jbchah a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "SRS_VERSION" ;
+    dct:description "Social Responsiveness Scale Version" ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "SRS_VERSION" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices [ rdfs:label "adult" ;
+            reproschema:value "2" ],
+        [ rdfs:label "child" ;
+            reproschema:value "1" ] ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_ABC_STANDARD_ltkhqg a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_ABC_STANDARD" ;
+    dct:description "Vineland adaptive behavior composite standard score" ;
+    nidm:isAbout term_M0000344: ;
+    nidm:maxValue "160" ;
+    nidm:minValue "20" ;
+    nidm:sourceVariable "VINELAND_ABC_STANDARD" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_COMMUNICATION_STANDARD_ocmdai a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_COMMUNICATION_STANDARD" ;
+    dct:description "Vineland Adaptive Behavior Scales Communication Standard Score" ;
+    nidm:isAbout term_M0000344: ;
+    nidm:maxValue "160" ;
+    nidm:minValue "20" ;
+    nidm:sourceVariable "VINELAND_COMMUNICATION_STANDARD" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_COMMUNITY_V_SCALED_ip07m4 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_COMMUNITY_V_SCALED" ;
+    dct:description "Vineland Adaptive Behavior Scales Community Daily Living Skills V Scaled Score" ;
+    nidm:isAbout term_M0000344: ;
+    nidm:maxValue "24" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "VINELAND_COMMUNITY_V_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_COPING_V_SCALED_25t5q7g a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_COPING_V_SCALED" ;
+    dct:description "Vineland adaptive behavior scales coping skills V scaled score" ;
+    nidm:isAbout term_M0000344: ;
+    nidm:maxValue "24" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "VINELAND_COPING_V_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_DAILYLVNG_STANDARD_1ki8680 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_DAILYLVNG_STANDARD" ;
+    dct:description "Vineland Adaptive Behavior Scales Daily Living Skills Standard Score" ;
+    nidm:isAbout term_M0000344: ;
+    nidm:maxValue "160" ;
+    nidm:minValue "20" ;
+    nidm:sourceVariable "VINELAND_DAILYLVNG_STANDARD" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_DOMESTIC_V_SCALED_jora9n a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_DOMESTIC_V_SCALED" ;
+    dct:description "Vineland Adaptive Behavior Scales Domestic Daily Living Skills V Scaled Score" ;
+    nidm:isAbout term_M0000344: ;
+    nidm:maxValue "24" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "VINELAND_DOMESTIC_V_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_EXPRESSIVE_V_SCALED_1qp7vf1 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_EXPRESSIVE_V_SCALED" ;
+    dct:description "Vineland Adaptive Behavior Scales Expressive Language V Scaled Score" ;
+    nidm:isAbout term_M0000344: ;
+    nidm:maxValue "24" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "VINELAND_EXPRESSIVE_V_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_INFORMANT_egbv0m a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_INFORMANT" ;
+    dct:description "Vineland adaptive behavior scales informant" ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "VINELAND_INFORMANT" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices [ rdfs:label "Self" ;
+            reproschema:value "2" ],
+        [ rdfs:label "Parent" ;
+            reproschema:value "1" ] ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_INTERPERSONAL_V_SCALED_3ncgrqc a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_INTERPERSONAL_V_SCALED" ;
+    dct:description "Vineland adpadtive behavior scales interpersonal relationsips V scaled score" ;
+    nidm:isAbout term_M0000344: ;
+    nidm:maxValue "24" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "VINELAND_INTERPERSONAL_V_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_PERSONAL_V_SCALED_5d5m3k a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_PERSONAL_V_SCALED" ;
+    dct:description "Vineland Adaptive Behavior Scales Personal DAily Living Skills V Scaled Score" ;
+    nidm:isAbout term_M0000344: ;
+    nidm:maxValue "24" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "VINELAND_PERSONAL_V_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_PLAY_V_SCALED_c8n8gk a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_PLAY_V_SCALED" ;
+    dct:description "Vineland adaptive behavior scales play and leisure time V scaled score" ;
+    nidm:isAbout term_M0000344: ;
+    nidm:maxValue "24" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "VINELAND_PLAY_V_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_RECEPTIVE_V_SCALED_320kt24 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_RECEPTIVE_V_SCALED" ;
+    dct:description "Vineland Adaptive Behavior Scales Receptive Language V Scaled Score" ;
+    nidm:isAbout term_BehavioralInstrument: ;
+    nidm:maxValue "24" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "VINELAND_RECEPTIVE_V_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_SOCIAL_STANDARD_1truqf5 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_SOCIAL_STANDARD" ;
+    dct:description "Vineland adaptive behavior scales socialization standard score" ;
+    nidm:isAbout term_M0000344: ;
+    nidm:maxValue "160" ;
+    nidm:minValue "20" ;
+    nidm:sourceVariable "VINELAND_SOCIAL_STANDARD" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_SUM_SCORES_2ouclk4 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_SUM_SCORES" ;
+    dct:description "Sum of Vineland standard scores (Communication + Daily Living Skills + Socialization)" ;
+    nidm:isAbout term_M0000344: ;
+    nidm:maxValue "480" ;
+    nidm:minValue "76" ;
+    nidm:sourceVariable "VINELAND_SUM_SCORES" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VINELAND_WRITTEN_V_SCALED_1c2lkpo a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VINELAND_WRITTEN_V_SCALED" ;
+    dct:description "Vineland Adaptive Behavior Scales Written Language V Scaled Score" ;
+    nidm:isAbout term_M0000344: ;
+    nidm:maxValue "24" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "VINELAND_WRITTEN_V_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VIQ_21h61js a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VIQ" ;
+    dct:description "verbal intelligence score" ;
+    nidm:isAbout term_ilx_0739359: ;
+    nidm:maxValue "169" ;
+    nidm:minValue "31" ;
+    nidm:sourceVariable "VIQ" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:VIQ_TEST_TYPE_3t2h5jo a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "VIQ_TEST_TYPE" ;
+    dct:description "IQ test administered for verbal IQ" ;
+    nidm:maxValue "NA" ;
+    nidm:minValue "NA" ;
+    nidm:sourceVariable "VIQ_TEST_TYPE" ;
+    nidm:valueType xsd:complexType ;
+    reproschema:choices "DAS_II_SA",
+        "GIT",
+        "HAWIK",
+        "PPVT",
+        "WAIS_III",
+        "WASI",
+        "WISC_III",
+        "WISC_III_DUTCH",
+        "WISC_IV_4",
+        "WISC_IV_FULL",
+        "WST" ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_BLK_DSN_SCALED_b9ouu7 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_BLK_DSN_SCALED" ;
+    dct:description "WISC-IV Block design scaled" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "19" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "WISC_IV_BLK_DSN_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_CODING_SCALED_3k9n7ef a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_CODING_SCALED" ;
+    dct:description "WISC-IV coding scaled" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "19" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "WISC_IV_CODING_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_DIGIT_SPAN_SCALED_ptlm1t a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_DIGIT_SPAN_SCALED" ;
+    dct:description "WISC-IV Digit span scaled" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "19" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "WISC_IV_DIGIT_SPAN_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_INFO_SCALED_1bqk3pb a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_INFO_SCALED" ;
+    dct:description "WISC-IV Information scaled" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "19" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "WISC_IV_INFO_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_LET_NUM_SCALED_3n8g31q a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_LET_NUM_SCALED" ;
+    dct:description "WISC-IV Letter-Number sequencing scaled" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "19" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "WISC_IV_LET_NUM_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_MATRIX_SCALED_1rb25lg a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_MATRIX_SCALED" ;
+    dct:description "WISC-IV Matrix reasoning scaled" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "19" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "WISC_IV_MATRIX_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_PIC_CON_SCALED_udtkj9 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_PIC_CON_SCALED" ;
+    dct:description "WISC-IV Picture concepts scaled" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "19" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "WISC_IV_PIC_CON_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_PRI_1uu8gk6 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_PRI" ;
+    dct:description "WISC-IV perceptual reasoning index" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "57" ;
+    nidm:minValue "3" ;
+    nidm:sourceVariable "WISC_IV_PRI" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_PSI_34bmh1f a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_PSI" ;
+    dct:description "WISC-IV processing speed index" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "38" ;
+    nidm:minValue "2" ;
+    nidm:sourceVariable "WISC_IV_PSI" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_SIM_SCALED_d5kk4h a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_SIM_SCALED" ;
+    dct:description "WISC-IV Sim scaled" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "19" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "WISC_IV_SIM_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_SYM_SCALED_16raiog a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_SYM_SCALED" ;
+    dct:description "WISC-IV symbol search scaled" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "19" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "WISC_IV_SYM_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_VCI_24hguct a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_VCI" ;
+    dct:description "WISC-IV verbal comprehension index" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "57" ;
+    nidm:minValue "3" ;
+    nidm:sourceVariable "WISC_IV_VCI" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_VOCAB_SCALED_74es1p a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_VOCAB_SCALED" ;
+    dct:description "WISC-IV vocabulary scaled" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "19" ;
+    nidm:minValue "1" ;
+    nidm:sourceVariable "WISC_IV_VOCAB_SCALED" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:WISC_IV_WMI_3t25hi9 a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "WISC_IV_WMI" ;
+    dct:description "WISC-IV working memory index" ;
+    nidm:isAbout term_CAO_00910: ;
+    nidm:maxValue "38" ;
+    nidm:minValue "2" ;
+    nidm:sourceVariable "WISC_IV_WMI" ;
+    nidm:valueType xsd:integer ;
+    ilx:ilx_0739289 "NIDM" .
+
+niiri:fcd4e476-8640-11f1-a85c-d404e6748560 a prov:Entity ;
+    rdfs:label "NIDM RDF document" ;
+    dct:format "turtle" ;
+    nidm:outputFormat "turtle" ;
+    nfo:filename "nidm.ttl" ;
+    prov:wasGeneratedBy niiri:fcd4e390-8640-11f1-a85c-d404e6748560 .
+
+niiri:ea977f00-8640-11f1-a85c-d404e6748560 a bids:Dataset,
+        prov:Collection,
+        prov:Entity ;
+    bids:BIDSVersion "1.4.2"^^xsd:string ;
+    dct:license "Creative Commons, Attribution-NonCommercial-Share Alike License"^^xsd:string ;
+    dcat:creator "http://fcon_1000.projects.nitrc.org/indi/abide/abide_I.html"^^xsd:string ;
+    prov:hadMember niiri:fad7ccd8-8640-11f1-a85c-d404e6748560,
+        niiri:fb70d75c-8640-11f1-a85c-d404e6748560,
+        niiri:fc1d25fc-8640-11f1-a85c-d404e6748560 .
+
+niiri:fad7c8dc-8640-11f1-a85c-d404e6748560 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ba977c62-8640-11f1-a85c-d404e6748560 .
+
+niiri:fad7cba2-8640-11f1-a85c-d404e6748560 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:fad7c8dc-8640-11f1-a85c-d404e6748560 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:fad7ce9a-8640-11f1-a85c-d404e6748560 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:fad7ccd8-8640-11f1-a85c-d404e6748560 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:ADI_RRB_TOTAL_C_2s8kji "n/a"^^xsd:string ;
+    niiri:ADI_R_ONSET_TOTAL_D_152ah6e "n/a"^^xsd:string ;
+    niiri:ADI_R_RSRCH_RELIABLE_44nvpm "n/a"^^xsd:string ;
+    niiri:ADI_R_SOCIAL_TOTAL_A_oa4kt1 "n/a"^^xsd:string ;
+    niiri:ADI_R_VERBAL_TOTAL_BV_20medvm "n/a"^^xsd:string ;
+    niiri:ADOS_COMM_1btckt5 "n/a"^^xsd:string ;
+    niiri:ADOS_GOTHAM_RRB_3ivmn33 "n/a"^^xsd:string ;
+    niiri:ADOS_GOTHAM_SEVERITY_3d9oct2 "n/a"^^xsd:string ;
+    niiri:ADOS_GOTHAM_SOCAFFECT_1c731j2 "n/a"^^xsd:string ;
+    niiri:ADOS_GOTHAM_TOTAL_578t8a "n/a"^^xsd:string ;
+    niiri:ADOS_MODULE_lgv0jh "n/a"^^xsd:string ;
+    niiri:ADOS_RSRCH_RELIABLE_1bidqik "n/a"^^xsd:string ;
+    niiri:ADOS_SOCIAL_3c256lc "n/a"^^xsd:string ;
+    niiri:ADOS_STEREO_BEHAV_dc5jge "n/a"^^xsd:string ;
+    niiri:ADOS_TOTAL_7n4g9h "n/a"^^xsd:string ;
+    niiri:AGE_AT_MPRAGE_13q93m6 "n/a"^^xsd:string ;
+    niiri:AGE_AT_SCAN_3nnia3l "56.2"^^xsd:string ;
+    niiri:AQ_TOTAL_3alsd04 "n/a"^^xsd:string ;
+    niiri:BMI_1vn4o0m "n/a"^^xsd:string ;
+    niiri:COMORBIDITY_fmukvk "n/a"^^xsd:string ;
+    niiri:CURRENT_MED_STATUS_1vc6meg "n/a"^^xsd:string ;
+    niiri:DSM_IV_TR_1f5tjqv "0"^^xsd:string ;
+    niiri:DX_GROUP_3rnktc5 "2"^^xsd:string ;
+    niiri:EYE_STATUS_AT_SCAN_31nh9cg "2"^^xsd:string ;
+    niiri:FIQ_2gtns2q "120"^^xsd:string ;
+    niiri:FIQ_TEST_TYPE_21vpgsg "WASI"^^xsd:string ;
+    niiri:HANDEDNESS_CATEGORY_crg13 "R"^^xsd:string ;
+    niiri:HANDEDNESS_SCORES_1eo82j0 "n/a"^^xsd:string ;
+    niiri:MEDICATION_NAME_3dtsrca "n/a"^^xsd:string ;
+    niiri:OFF_STIMULANTS_AT_SCAN_1lqs782 "n/a"^^xsd:string ;
+    niiri:PIQ_3rhjp1l "128"^^xsd:string ;
+    niiri:PIQ_TEST_TYPE_5oan7a "WASI"^^xsd:string ;
+    niiri:SCQ_TOTAL_3okmkot "n/a"^^xsd:string ;
+    niiri:SEX_33lb1ms "1"^^xsd:string ;
+    niiri:SRS_AWARENESS_2bhs1h6 "n/a"^^xsd:string ;
+    niiri:SRS_COGNITION_3faiggt "n/a"^^xsd:string ;
+    niiri:SRS_COMMUNICATION_1o6sb4r "n/a"^^xsd:string ;
+    niiri:SRS_MANNERISMS_31l4bkj "n/a"^^xsd:string ;
+    niiri:SRS_MOTIVATION_11lbk80 "n/a"^^xsd:string ;
+    niiri:SRS_RAW_TOTAL_12ok81p "n/a"^^xsd:string ;
+    niiri:SRS_VERSION_1jbchah "n/a"^^xsd:string ;
+    niiri:VINELAND_ABC_STANDARD_ltkhqg "n/a"^^xsd:string ;
+    niiri:VINELAND_COMMUNICATION_STANDARD_ocmdai "n/a"^^xsd:string ;
+    niiri:VINELAND_COMMUNITY_V_SCALED_ip07m4 "n/a"^^xsd:string ;
+    niiri:VINELAND_COPING_V_SCALED_25t5q7g "n/a"^^xsd:string ;
+    niiri:VINELAND_DAILYLVNG_STANDARD_1ki8680 "n/a"^^xsd:string ;
+    niiri:VINELAND_DOMESTIC_V_SCALED_jora9n "n/a"^^xsd:string ;
+    niiri:VINELAND_EXPRESSIVE_V_SCALED_1qp7vf1 "n/a"^^xsd:string ;
+    niiri:VINELAND_INFORMANT_egbv0m "n/a"^^xsd:string ;
+    niiri:VINELAND_INTERPERSONAL_V_SCALED_3ncgrqc "n/a"^^xsd:string ;
+    niiri:VINELAND_PERSONAL_V_SCALED_5d5m3k "n/a"^^xsd:string ;
+    niiri:VINELAND_PLAY_V_SCALED_c8n8gk "n/a"^^xsd:string ;
+    niiri:VINELAND_RECEPTIVE_V_SCALED_320kt24 "n/a"^^xsd:string ;
+    niiri:VINELAND_SOCIAL_STANDARD_1truqf5 "n/a"^^xsd:string ;
+    niiri:VINELAND_SUM_SCORES_2ouclk4 "n/a"^^xsd:string ;
+    niiri:VINELAND_WRITTEN_V_SCALED_1c2lkpo "n/a"^^xsd:string ;
+    niiri:VIQ_21h61js "109"^^xsd:string ;
+    niiri:VIQ_TEST_TYPE_3t2h5jo "WASI"^^xsd:string ;
+    niiri:WISC_IV_BLK_DSN_SCALED_b9ouu7 "n/a"^^xsd:string ;
+    niiri:WISC_IV_CODING_SCALED_3k9n7ef "n/a"^^xsd:string ;
+    niiri:WISC_IV_DIGIT_SPAN_SCALED_ptlm1t "n/a"^^xsd:string ;
+    niiri:WISC_IV_INFO_SCALED_1bqk3pb "n/a"^^xsd:string ;
+    niiri:WISC_IV_LET_NUM_SCALED_3n8g31q "n/a"^^xsd:string ;
+    niiri:WISC_IV_MATRIX_SCALED_1rb25lg "n/a"^^xsd:string ;
+    niiri:WISC_IV_PIC_CON_SCALED_udtkj9 "n/a"^^xsd:string ;
+    niiri:WISC_IV_PRI_1uu8gk6 "n/a"^^xsd:string ;
+    niiri:WISC_IV_PSI_34bmh1f "n/a"^^xsd:string ;
+    niiri:WISC_IV_SIM_SCALED_d5kk4h "n/a"^^xsd:string ;
+    niiri:WISC_IV_SYM_SCALED_16raiog "n/a"^^xsd:string ;
+    niiri:WISC_IV_VCI_24hguct "n/a"^^xsd:string ;
+    niiri:WISC_IV_VOCAB_SCALED_74es1p "n/a"^^xsd:string ;
+    niiri:WISC_IV_WMI_3t25hi9 "n/a"^^xsd:string ;
+    nfo:filename "bids::participants.tsv"^^xsd:string ;
+    prov:wasGeneratedBy niiri:fad7cba2-8640-11f1-a85c-d404e6748560 .
+
+niiri:fb70d2e8-8640-11f1-a85c-d404e6748560 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:fb7053a4-8640-11f1-a85c-d404e6748560 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:fad7ce9a-8640-11f1-a85c-d404e6748560 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:fb70d75c-8640-11f1-a85c-d404e6748560 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 2.73e-03 ;
+    bids:FlipAngle "10"^^xsd:int ;
+    bids:PhaseEncodingDirection "j-"^^xsd:string ;
+    crypto:sha512 "a40b580c6478666a74bea7b0f8f6a9a1905c220019e46ee366cd1d50305677be0319f6bc4d6991fd4de1225866a4c34ca251ba86734f7bdb77b0e7c9adced40c"^^xsd:string ;
+    dicom:AcquisitionMatrix "256x256"^^xsd:string ;
+    dicom:InversionTime 8e-01 ;
+    dicom:MagneticFieldStrength "3"^^xsd:int ;
+    dicom:Manufacturer "Siemens"^^xsd:string ;
+    dicom:PixelBandwidth 2e+02 ;
+    dicom:RepetitionTime 1.59e+00 ;
+    dicom:ScanOptions "FS"^^xsd:string ;
+    dicom:ScanningSequence "MPRAGE"^^xsd:string ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::orcd/data/satra/002/datasets/simple2_datalad/study-ABIDE/site-Caltech/derivatives/nidm_4.5.0//sub-0051491/anat/sub-0051491_T1w.nii.gz"^^xsd:string ;
+    prov:Location "https://fcp-indi.s3.amazonaws.com/data/Projects/ABIDE/RawDataBIDS/Caltech/sub-0051491/anat/sub-0051491_T1w.nii.gz"^^xsd:string ;
+    prov:wasGeneratedBy niiri:fb70d2e8-8640-11f1-a85c-d404e6748560 .
+
+niiri:fc1d2246-8640-11f1-a85c-d404e6748560 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:fb7053a4-8640-11f1-a85c-d404e6748560 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:fad7ce9a-8640-11f1-a85c-d404e6748560 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:fc1d25fc-8640-11f1-a85c-d404e6748560 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3e-02 ;
+    bids:FlipAngle "75"^^xsd:int ;
+    bids:PhaseEncodingDirection "j-"^^xsd:string ;
+    bids:SliceTiming "1.0,0.0,1.0588199999999999,0.05882,1.11765,0.11765,1.1764700000000001,0.17647,1.23529,0.23529,1.29412,0.29412,1.35294,0.35294,1.41176,0.41176,1.4705899999999998,0.47058999999999995,1.5294100000000002,0.5294099999999999,1.58824,0.58824,1.64706,0.64706,1.70588,0.70588,1.76471,0.76471,1.8235299999999999,0.82353,1.88235,0.88235,1.9411800000000001,0.9411799999999999"^^xsd:string ;
+    crypto:sha512 "256203ea88355e08d97920a8f44ea884c2687bf1cad411c17535917bb4a413632730c673d2ec32f42bc2036050448ba8bbff8d124a916f0a62cc7bc28ed45dd3"^^xsd:string ;
+    dicom:AcquisitionMatrix "64x64"^^xsd:string ;
+    dicom:Manufacturer "Siemens"^^xsd:string ;
+    dicom:PixelBandwidth 2.604e+03 ;
+    dicom:PulseSequenceName "EPI"^^xsd:string ;
+    dicom:RepetitionTime 2e+00 ;
+    dicom:ScanOptions "FS"^^xsd:string ;
+    nidm:AcquisitionObject 1 ;
+    nidm:Task "rest"^^xsd:string ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:FlowWeighted ;
+    nidm:hadImageUsageType nidm:Functional ;
+    nfo:filename "bids::orcd/data/satra/002/datasets/simple2_datalad/study-ABIDE/site-Caltech/derivatives/nidm_4.5.0//sub-0051491/func/sub-0051491_task-rest_run-1_bold.nii.gz"^^xsd:string ;
+    prov:Location "https://fcp-indi.s3.amazonaws.com/data/Projects/ABIDE/RawDataBIDS/Caltech/sub-0051491/func/sub-0051491_task-rest_run-1_bold.nii.gz"^^xsd:string ;
+    prov:wasGeneratedBy niiri:fc1d2246-8640-11f1-a85c-d404e6748560 .
+
+niiri:fcd4e390-8640-11f1-a85c-d404e6748560 a prov:Activity ;
+    rdfs:label "Create NIDM RDF from BIDS dataset" ;
+    nidm:outputFormat "turtle" ;
+    prov:endedAtTime "2026-07-23T02:48:30.303556+00:00" ;
+    prov:startedAtTime "2026-07-23T02:48:30.303556+00:00" ;
+    prov:used niiri:ea977f00-8640-11f1-a85c-d404e6748560 ;
+    prov:wasAssociatedWith niiri:fcd4e430-8640-11f1-a85c-d404e6748560 .
+
+niiri:fcd4e430-8640-11f1-a85c-d404e6748560 a prov:SoftwareAgent ;
+    rdfs:label "bidsmri2nidm" ;
+    nidm:command "bidsmri2nidm.py" ;
+    schema:isPartOf niiri:fcd4e458-8640-11f1-a85c-d404e6748560 ;
+    schema:runtimePlatform "Python 3.11.15" ;
+    schema:softwareVersion "1.0.0" .
+
+niiri:fcd4e458-8640-11f1-a85c-d404e6748560 a prov:SoftwareAgent ;
+    rdfs:label "PyNIDM" ;
+    schema:softwareVersion "4.5.0" .
+
+term_BehavioralInstrument: a prov:Entity ;
+    rdfs:label "Behavioral Instrument" .
+
+term_ilx_0101292: a prov:Entity ;
+    rdfs:label "Biological sex" .
+
+term_ilx_0739359: a prov:Entity ;
+    rdfs:label "verbal intelligence quotient" .
+
+term_ilx_0739363: a prov:Entity ;
+    rdfs:label "performance intelligence quotient" .
+
+term_ilx_0739365: a prov:Entity ;
+    rdfs:label "full intelligence quotient" .
+
+term_0010_1022: a prov:Entity ;
+    rdfs:label "Patient's Body Mass Index" .
+
+term_ilx_0100400: a prov:Entity ;
+    rdfs:label "Age" .
+
+niiri:ba977c62-8640-11f1-a85c-d404e6748560 a nidm:Project,
+        prov:Activity ;
+    dctypes:title "ABIDE - Caltech"^^xsd:string .
+
+niiri:fb7053a4-8640-11f1-a85c-d404e6748560 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ba977c62-8640-11f1-a85c-d404e6748560 .
+
+term_Diagnosis: a prov:Entity ;
+    rdfs:label "Diagnosis" .
+
+term_PATO_0002201: a prov:Entity ;
+    rdfs:label "handedness" .
+
+niiri:fad7ce9a-8640-11f1-a85c-d404e6748560 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "51491"^^xsd:string .
+
+term_CAO_00962: a prov:Entity ;
+    rdfs:label "Autism diagnostic observation schedule" .
+
+term_M0000344: a prov:Entity ;
+    rdfs:label "Behavior, Adaptive" .
+
+term_CAO_00910: a prov:Entity ;
+    rdfs:label "Wechsler intelligence scale for children - revised" .
+
+nidm:PersonalDataElement rdfs:subClassOf nidm:DataElement .
+
